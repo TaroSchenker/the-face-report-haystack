@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "the-face-report-haystack"
+version = "0.1.0"
+description = "Haystack 2.x/3.x components and keyless MCP examples for face-shape eyewear, hairstyle, and beard guides plus 2.05M-analysis dataset statistics from The Face Report."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [
+  {name = "The Face Report", email = "contact@thefacereport.com"}
+]
+keywords = ["haystack", "face-shape", "styling", "eyewear", "hairstyles", "mcp", "rag"]
+dependencies = [
+  "haystack-ai>=2.0.0",
+]
+
+[project.urls]
+Homepage = "https://thefacereport.com/"
+Documentation = "https://thefacereport.com/developers"
+Repository = "https://github.com/TaroSchenker/the-face-report-haystack"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+the_face_report_haystack = ["data/face_shape_guides.json"]
